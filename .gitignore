@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+config.local.*
+
+# Keys & certificates
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Local data & caches
+.cache/
+data/
+*.db
+*.sqlite*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
